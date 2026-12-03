@@ -12,8 +12,9 @@ __pycache__/
 .idea/
 .vscode/
 
-# Ignore these Directories
+# Ignore these Directories and files
 Trial/
+Data/dataNew.csv
 
 # OS files
 .DS_Store

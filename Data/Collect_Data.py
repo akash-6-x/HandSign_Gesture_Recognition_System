@@ -1,13 +1,17 @@
 import cv2
 import mediapipe as mp
 import csv
+import pathlib
 
 mp_hands = mp.solutions.hands
 mp_draw = mp.solutions.drawing_utils
 hands = mp_hands.Hands()
 cap = cv2.VideoCapture(0)
 
-file = open('dataNew.csv', mode='a', newline='')
+DATA_DIR = pathlib.Path(__file__).resolve().parent
+DATA_FILE = DATA_DIR / "dataNew.csv"
+
+file = open(DATA_FILE, mode='a', newline='')
 writer = csv.writer(file)
 
 label = input("Enter label: ")
