@@ -3,9 +3,6 @@ import mediapipe as mp
 import numpy as np
 from keras.models import load_model
 
-import os
-print(os.getcwd())
-print(__file__)
 # LOAD BOTH MODELS
 model_numbers = load_model("Models/gesture_numbers.h5")
 model_alphabets = load_model("Models/gesture_alphabets.h5")

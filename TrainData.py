@@ -1,12 +1,9 @@
-import os
-
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Dense
 from tensorflow.keras.utils import to_categorical
-import os
-print(os.getcwd())
+
 # Load data
 while(True):
     trainWhichModel = int(input("1-->Numerical Model with Numerical Data\n2-->Alphabets Model with Alphabets Data\nYour Input: "))
